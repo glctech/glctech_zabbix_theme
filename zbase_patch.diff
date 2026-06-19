@@ -1,0 +1,20 @@
+--- a/ui/include/classes/core/ZBase.php
++++ b/ui/include/classes/core/ZBase.php
+@@ -372,7 +372,8 @@
+ 	public static function getThemes() {
+ 		return [
+ 			'blue-theme' => _('Blue'),
+ 			'dark-theme' => _('Dark'),
++			'glctech-theme' => _('GLCtech'),
+ 			'hc-light' => _('High-contrast light'),
+ 			'hc-dark' => _('High-contrast dark')
+ 		];
+@@ -380,7 +381,7 @@
+ 
+ 	public static function getColorScheme(string $theme): string {
+ 		return match ($theme) {
+-			'dark-theme', 'hc-dark' => ZBX_COLOR_SCHEME_DARK,
++			'dark-theme', 'hc-dark', 'glctech-theme' => ZBX_COLOR_SCHEME_DARK,
+ 			default => ZBX_COLOR_SCHEME_LIGHT
+ 		};
+ 	}
